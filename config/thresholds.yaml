@@ -1,0 +1,11 @@
+alerts:
+  delinquency_unit_rate:
+    warning: 0.20
+    critical: 0.35
+  write_off_unit_rate:
+    warning: 0.08
+    critical: 0.15
+  write_off_dollar_rate:
+    warning: 0.05
+    critical: 0.10
+
